@@ -1,0 +1,65 @@
+{
+    "model_name": "Шкала 3",
+    "target": "Досуточная летальность",
+    "model_metrics": {
+        "AUC_mean": 0.9311942959001783,
+        "AUC_CI_lower": 0.8697634059077621,
+        "AUC_CI_upper": 0.9844121798749748,
+        "Pseudo_R2_mean": 0.4716831459845192,
+        "AIC_mean": 48.32672353483565,
+        "BIC_mean": 60.52313850791915
+    },
+    "risk_thresholds": {
+        "prob_low": 0.3671563573758438,
+        "prob_high": 0.7740982434727838,
+        "points_low": 63.167793177840316,
+        "points_high": 94.92991397727042,
+        "se_low": 1.0,
+        "sp_low": 0.7664670658682635,
+        "se_high": 0.8,
+        "sp_high": 0.9580838323353293,
+        "optimal_threshold": 0.3671563573758438,
+        "optimal_se": 1.0,
+        "optimal_sp": 0.7664670658682635
+    },
+    "nomogram_parameters": {
+        "baseline_lp": -4.076572506062658,
+        "scale": 17.88373286255599,
+        "intercept_lr": -4.225563503224635
+    },
+    "features": [
+        {
+            "name": "Креатинин крови (мкМоль/л)",
+            "coefficient_lr": 0.008948109733382819,
+            "p_value_firth": 0.01909614774609269,
+            "coefficient_firth": 0.007877413488650141,
+            "impute_value": 99.3,
+            "original_min": 2.0,
+            "original_max": 626.9,
+            "is_inverted": false,
+            "is_integer": false
+        },
+        {
+            "name": "Лактат крови (мМоль/л)",
+            "coefficient_lr": 0.29641171216350326,
+            "p_value_firth": 0.00011163687260575469,
+            "coefficient_firth": 0.3680557755812645,
+            "impute_value": 2.8,
+            "original_min": 0.5,
+            "original_max": 15.0,
+            "is_inverted": false,
+            "is_integer": false
+        },
+        {
+            "name": "Альбумин (г/л)",
+            "coefficient_lr": 0.05522817713586635,
+            "p_value_firth": 0.06038329861125309,
+            "coefficient_firth": 0.09800999421111399,
+            "impute_value": 11.0,
+            "original_min": 12.2,
+            "original_max": 46.1,
+            "is_inverted": true,
+            "is_integer": false
+        }
+    ]
+}
